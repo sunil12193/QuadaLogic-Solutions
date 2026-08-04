@@ -18,9 +18,9 @@ export default function Navbar() {
     const [open, setOpen] = useState(false);
 
     return (
-        <header className="sticky top-0 px-10 z-50 bg-white shadow-sm">
+        <header className="sticky top-0 px-10 lg:px-20 z-50 bg-white shadow-sm">
 
-            <div className="flex h-20  items-center justify-between px-6">
+            <div className="flex h-20  items-center justify-between">
 
                 {/* Logo */}
                 <Link href="/" className="flex items-center gap-3">

@@ -14,8 +14,8 @@ import {
 
 export default function TopBar() {
   return (
-    <div className="hidden lg:block px-10 border-b border-slate-800 bg-slate-950 text-white">
-      <div className="mx-auto flex py-1 items-center justify-between px-6">
+    <div className="hidden lg:block px-10 lg:px-20 border-b border-slate-800 bg-slate-950 text-white">
+      <div className="flex py-1 items-center justify-between">
 
         {/* Left Side */}
         <div className="flex items-center gap-6 text-sm">

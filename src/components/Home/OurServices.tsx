@@ -3,11 +3,16 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
 import { serviceData } from "@/data/service/service.dummy";
+import { BannerContent } from "@/types/banner/banner";
+
+interface Props {
+  data: BannerContent;
+}
 
 export default function OurServices() {
   return (
-    <section className="bg-slate-50 py-24">
-      <div className="mx-auto max-w-7xl px-6">
+    <section className="bg-slate-50 px-8 lg:px-20 py-8 lg:py-15">
+      <div className="">
 
         {/* Heading */}
         <div className="mx-auto mb-16 max-w-3xl text-center">

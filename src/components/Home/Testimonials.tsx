@@ -7,11 +7,16 @@ import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation, Pagination, Autoplay } from "swiper/modules";
 
 import { testimonialData } from "@/data/testimonial.dummy";
+import { BannerContent } from "@/types/banner/banner";
+
+interface Props {
+  data: BannerContent;
+}
 
 export default function Testimonials() {
   return (
-    <section className="bg-slate-50 py-24">
-      <div className="mx-auto max-w-7xl px-6">
+    <section className="bg-slate-50 px-10 lg:px-20 py-8 lg:py-15">
+      <div className="">
 
         {/* Heading */}
 

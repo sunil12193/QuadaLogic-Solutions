@@ -50,21 +50,16 @@ export const navbarData: NavItem[] = [
   },
   {
     id: 4,
-    title: "Portfolio",
-    href: "/portfolio",
-  },
-  {
-    id: 5,
     title: "Blog",
     href: "/blog",
   },
   {
-    id: 6,
+    id: 5,
     title: "Careers",
     href: "/careers",
   },
   {
-    id: 7,
+    id: 6,
     title: "Contact",
     href: "/contact",
   },

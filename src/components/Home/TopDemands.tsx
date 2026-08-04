@@ -3,11 +3,16 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
 import { demandData } from "@/data/demand.dummy";
+import { BannerContent } from "@/types/banner/banner";
+
+interface Props {
+  data: BannerContent;
+}
 
 export default function TopDemands() {
   return (
-    <section className="bg-white py-24">
-      <div className="mx-auto max-w-7xl px-6">
+    <section className="bg-white px-8 lg:px-20 py-8 lg:py-15">
+      <div className="">
 
         {/* Section Header */}
         <div className="mx-auto mb-16 max-w-3xl text-center">

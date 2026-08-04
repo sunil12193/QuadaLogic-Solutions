@@ -27,9 +27,9 @@ const socialIcons = {
 
 export default function Footer() {
   return (
-    <footer className="bg-slate-950 text-slate-300">
+    <footer className="bg-slate-950 px-10 lg:px-20 text-slate-300">
 
-      <div className="mx-auto max-w-7xl px-6 py-20">
+      <div className="py-10 md:py-20">
 
         <div className="grid gap-12 lg:grid-cols-12">
 
