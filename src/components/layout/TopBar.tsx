@@ -40,15 +40,15 @@ export default function TopBar() {
             className="flex items-center gap-2 transition hover:text-blue-400"
           >
             <Phone size={15} />
-            +91 75033 97153
+            +91 9311601456
           </Link>
 
           <Link
-            href="mailto:hello@quadlogicsolutions.com"
+            href="mailto:ssunil4217@gmail.com"
             className="flex items-center gap-2 transition hover:text-blue-400"
           >
             <Mail size={15} />
-            hello@quadlogicsolutions.com
+            ssunil4217@gmail.com
           </Link>
 
           <div className="flex items-center gap-3 border-l border-slate-700 pl-4">
