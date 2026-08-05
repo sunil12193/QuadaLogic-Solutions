@@ -3,8 +3,15 @@ import { Hero } from "@/types/banner/commonBanner.type";
 
 
 
-export const heroData: Hero = {
-  badge: "Our Blog",
+export const heroAbout: Hero = {
+  badge: "About",
+  heading: "Insights & Resources",
+  description:
+    "Discover expert articles, tutorials, technology trends, and business insights from QuadLogic Solutions.",
+  image: "/blogs/blog-hero.png",
+};
+export const heroCareer: Hero = {
+  badge: "Our Career",
   heading: "Insights & Resources",
   description:
     "Discover expert articles, tutorials, technology trends, and business insights from QuadLogic Solutions.",
