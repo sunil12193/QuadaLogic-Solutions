@@ -97,7 +97,7 @@ export default function BlogCard({
 
           {/* Tags */}
 
-          <div className="mt-6 flex flex-wrap gap-2">
+          <div className="py-2 flex flex-wrap gap-2">
 
             {blog.tags.slice(0, 4).map((tag) => (
 
@@ -114,53 +114,55 @@ export default function BlogCard({
 
           {/* Footer */}
 
-          <div className="mt-auto flex flex-col justify-between gap-6 border-t border-slate-200 pt-8 sm:flex-row sm:items-center">
+          <div className="mt-auto grid grid-cols-1 gap-2 border-t border-slate-200 pt-8 lg:grid-cols-12 lg:items-center">
 
-            {/* Author */}
+            {/* Author - 70% */}
 
-            <div className="flex items-center gap-4">
+            <div className="flex items-center gap-2 lg:col-span-7">
 
-              <Image
-                src={blog.author.avatar}
-                alt={blog.author.name}
-                width={56}
-                height={56}
-                className="rounded-full object-cover"
-              />
+              <div className="h-14 w-14 overflow-hidden rounded-full">
+
+                <Image
+                  src={blog.author.avatar}
+                  alt={blog.author.name}
+                  width={56}
+                  height={56}
+                  className="h-full w-full object-cover"
+                />
+
+              </div>
 
               <div>
 
                 <h4 className="font-semibold text-slate-900">
-
                   {blog.author.name}
-
                 </h4>
 
                 <p className="text-sm text-slate-500">
-
                   {blog.author.designation}
-
                 </p>
 
               </div>
 
             </div>
 
-            {/* Read Button */}
+            {/* Button - 30% */}
 
-            <Link
-              href={`/blog/${blog.slug}`}
-              className="inline-flex items-center gap-3 rounded-xl bg-blue-600 px-6 py-3 font-semibold text-white transition hover:bg-slate-900"
-            >
+            <div className="flex justify-start lg:col-span-5 lg:justify-end">
 
-              Read Article
+              <Link
+                href={`/blog/${blog.slug}`}
+                className="inline-flex items-center gap-1 rounded-xl bg-blue-600 px-3 py-3 font-semibold text-white transition hover:bg-slate-900"
+              >
+                Read Article
 
-              <ArrowRight
-                size={18}
-                className="transition group-hover:translate-x-1"
-              />
+                <ArrowRight
+                  size={18}
+                  className="transition group-hover:translate-x-1"
+                />
+              </Link>
 
-            </Link>
+            </div>
 
           </div>
 

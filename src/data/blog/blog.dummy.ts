@@ -15,7 +15,7 @@ export const blogPageData: BlogPageData = {
         heading: "Insights & Resources",
         description:
             "Discover expert articles, tutorials, technology trends, and business insights from QuadLogic Solutions.",
-        image: "/blog/blog-hero.png",
+        image: "/blogs/blog-hero.png",
     },
 
     featuredPost: {
@@ -107,7 +107,7 @@ export const blogPageData: BlogPageData = {
             id: 1,
             name: "Sunil Kumar",
             designation: "Founder & Full Stack Developer",
-            avatar: "/team/sunil.jpg",
+            avatar: "/user/sunil.jpeg",
         },
 
         publishedDate: "10 July 2026",
@@ -213,9 +213,9 @@ export const blogPageData: BlogPageData = {
 
             author: {
                 id: 2,
-                name: "Rahul Sharma",
+                name: "Sunil Kumar",
                 designation: "Frontend Developer",
-                avatar: "/team/rahul.jpg",
+                avatar: "/user/sunil.jpeg",
             },
 
             publishedDate: "05 July 2026",
@@ -302,9 +302,9 @@ export const blogPageData: BlogPageData = {
 
             author: {
                 id: 3,
-                name: "Amit Singh",
+                name: "Partham Sharma",
                 designation: "Cloud Engineer",
-                avatar: "/team/amit.jpg",
+                avatar: "/user/partham.jpeg",
             },
 
             publishedDate: "28 June 2026",
@@ -388,9 +388,9 @@ export const blogPageData: BlogPageData = {
 
             author: {
                 id: 4,
-                name: "Priya Kapoor",
+                name: "Mohit Kashyap",
                 designation: "UI/UX Designer",
-                avatar: "/team/priya.jpg",
+                avatar: "/user/mohit.jpeg",
             },
 
             publishedDate: "20 June 2026",
@@ -474,9 +474,9 @@ export const blogPageData: BlogPageData = {
 
             author: {
                 id: 5,
-                name: "Neha Gupta",
+                name: "Vipin kumar",
                 designation: "Digital Marketing Specialist",
-                avatar: "/team/neha.jpg",
+                avatar: "/user/vipin.jpeg",
             },
 
             publishedDate: "12 June 2026",

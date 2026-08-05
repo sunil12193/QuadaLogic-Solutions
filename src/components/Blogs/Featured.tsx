@@ -56,9 +56,9 @@ export default function FeaturedPost({
 
               {/* Title */}
 
-                <h2 className="text-3xl font-bold leading-tight text-slate-900 transition duration-300 group-hover:text-blue-600 ">
-                  {blog?.title}
-                </h2>
+              <h2 className="text-3xl font-bold leading-tight text-slate-900 transition duration-300 group-hover:text-blue-600 ">
+                {blog?.title}
+              </h2>
 
               {/* Excerpt */}
 
@@ -93,14 +93,16 @@ export default function FeaturedPost({
                 </div>
 
                 <div className="flex items-center gap-3">
+                  <div className="h-10 w-10 overflow-hidden rounded-full">
+                    <Image
+                      src={blog.author.avatar}
+                      alt={blog.author.name}
+                      width={40}
+                      height={40}
+                      className="h-full w-full object-cover"
+                    />
+                  </div>
 
-                  <Image
-                    src={blog.author.avatar}
-                    alt={blog.author.name}
-                    width={38}
-                    height={38}
-                    className="rounded-full object-cover"
-                  />
 
                   <div>
 
