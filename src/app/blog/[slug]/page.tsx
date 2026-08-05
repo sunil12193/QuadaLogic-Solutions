@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation";
-import BlogHero from "@/components/Blogs/BlogHero";
+import BlogHero from "@/components/Banner/Hero";
 
 import { blogPageData } from "@/data/blog/blog.dummy";
 import BlogContent from "@/components/Blogs/detail/BlogContent";
@@ -33,7 +33,7 @@ export default async function BlogDetailsPage({
         .slice(0, 3);
 
     return (
-        <main>
+        <main className="">
 
             {/* Banner */}
 

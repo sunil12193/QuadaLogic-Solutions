@@ -1,23 +1,17 @@
 import { PageBannerProps } from "@/types/banner/commonBanner.type";
+import { Hero } from "@/types/banner/commonBanner.type";
+
+
+
+export const heroData: Hero = {
+  badge: "Our Blog",
+  heading: "Insights & Resources",
+  description:
+    "Discover expert articles, tutorials, technology trends, and business insights from QuadLogic Solutions.",
+  image: "/blogs/blog-hero.png",
+};
 
 export const pageBannerData: Record<string, PageBannerProps> = {
-  about: {
-    title: "About Us",
-    subtitle:
-      "Learn more about QuadLogic Solutions and our mission to build world-class software.",
-
-    image: "/banners/about-banner.jpg",
-
-    breadcrumbs: [
-      {
-        label: "Home",
-        href: "/",
-      },
-      {
-        label: "About",
-      },
-    ],
-  },
 
   services: {
     title: "Our Services",

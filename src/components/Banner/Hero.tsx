@@ -1,6 +1,6 @@
 import Image from "next/image";
 
-interface BlogHeroProps {
+interface HeroProps {
   data: {
     badge?: string;
     heading: string;
@@ -9,7 +9,7 @@ interface BlogHeroProps {
   };
 }
 
-export default function BlogHero({ data }: BlogHeroProps) {
+export default function Hero({ data }: HeroProps) {
   return (
     <section className="relative overflow-hidden bg-gradient-to-br from-slate-950 via-slate-900 to-blue-950 py-24">
 

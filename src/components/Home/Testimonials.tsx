@@ -15,7 +15,7 @@ interface Props {
 
 export default function Testimonials() {
   return (
-    <section className="bg-slate-50 px-10 lg:px-20 py-8 lg:py-15">
+    <section className="bg-slate-50 px-8 lg:px-20 py-8 lg:py-15">
       <div className="">
 
         {/* Heading */}
@@ -60,7 +60,7 @@ export default function Testimonials() {
               slidesPerView: 3,
             },
           }}
-           className="testimonial-swiper !pb-16"
+          className="testimonial-swiper !pb-16"
         >
           {testimonialData.testimonials.map((item) => (
             <SwiperSlide key={item.id}>
@@ -96,14 +96,16 @@ export default function Testimonials() {
                 {/* Client */}
 
                 <div className="flex items-center gap-4">
+                  {/* <div className="h-15 w-15 overflow-hidden rounded-full">
+                    <Image
+                      src={item.image}
+                      alt={item.name}
+                      width={60}
+                      height={60}
+                      className="h-full w-full object-cover"
+                    />
+                  </div> */}
 
-                  <Image
-                    src={item.image}
-                    alt={item.name}
-                    width={60}
-                    height={60}
-                    className="rounded-full object-cover"
-                  />
 
                   <div>
 

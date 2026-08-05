@@ -106,14 +106,16 @@ export default function RelatedBlogs({
               <div className="mt-8 flex items-center justify-between">
 
                 <div className="flex items-center gap-3">
+                  <div className="h-10 w-10 overflow-hidden rounded-full">
 
-                  <Image
-                    src={blog.author.avatar}
-                    alt={blog.author.name}
-                    width={42}
-                    height={42}
-                    className="rounded-full object-cover"
-                  />
+                    <Image
+                      src={blog.author.avatar}
+                      alt={blog.author.name}
+                      width={42}
+                      height={42}
+                      className="h-full w-full object-cover"
+                    />
+                  </div>
 
                   <div>
 

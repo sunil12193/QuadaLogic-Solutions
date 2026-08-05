@@ -8,7 +8,7 @@ import BlogSidebar from "@/components/Blogs/BlogSidebar";
 import BlogPagination from "@/components/Blogs/BlogPagination";
 import { Blog, BlogCategory, BlogTag } from "@/types/blog/blog.type";
 import { blogPageData } from "@/data/blog/blog.dummy";
-import BlogHero from "@/components/Blogs/BlogHero";
+import Hero from "@/components/Banner/Hero";
 
 export default function BlogPage() {
   const [search, setSearch] = useState("");
@@ -74,7 +74,7 @@ export default function BlogPage() {
 
       {/* Hero */}
 
-      <BlogHero
+      <Hero
         data={blogPageData.hero}
       />
 
@@ -88,7 +88,7 @@ export default function BlogPage() {
 
       <section className="py-20">
 
-        <div className="mx-auto grid max-w-7xl gap-12 px-6 lg:grid-cols-3">
+        <div className="grid px-8 lg:px-20 gap-12 px-6 lg:grid-cols-3">
 
           {/* Blog List */}
 
