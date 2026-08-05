@@ -8,9 +8,9 @@ export const footerData: FooterData = {
   description:
     "QuadLogic Solutions is a modern software development company providing web, mobile, cloud, AI, and digital transformation services to businesses worldwide.",
 
-  phone: "+91 98765 43210",
+  phone: "+91 93116 01456 ",
 
-  email: "info@quadlogicsolutions.com",
+  email: "ssunil4217@gmail.com",
 
   address:
     "Ghaziabad, Uttar Pradesh, India",
@@ -51,7 +51,7 @@ export const footerData: FooterData = {
         {
           id: 3,
           title: "Careers",
-          href: "/careers",
+          href: "/career",
         },
         {
           id: 4,
