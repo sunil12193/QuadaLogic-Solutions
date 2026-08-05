@@ -10,14 +10,6 @@ export const blogPageData: BlogPageData = {
     description:
         "Stay updated with the latest trends in web development, AI, cloud computing, UI/UX, and digital transformation from the experts at QuadLogic Solutions.",
 
-    hero: {
-        badge: "Our Blog",
-        heading: "Insights & Resources",
-        description:
-            "Discover expert articles, tutorials, technology trends, and business insights from QuadLogic Solutions.",
-        image: "/blogs/blog-hero.png",
-    },
-
     featuredPost: {
         id: 1,
 
@@ -75,9 +67,9 @@ export const blogPageData: BlogPageData = {
                 }
             ]
         },
-        thumbnail: "/blog/featureImage.jpeg",
+        thumbnail: "/blogs/featureImage.jpeg",
 
-        coverImage: "/blog/featureImage.jpeg",
+        coverImage: "/blogs/featureImage.jpeg",
 
         category: {
             id: 1,
