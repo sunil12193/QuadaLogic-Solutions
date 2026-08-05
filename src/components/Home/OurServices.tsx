@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
-import { serviceData } from "@/data/service/service.dummy";
+import { homeServiceData } from "@/data/service/service.dummy";
 import { BannerContent } from "@/types/banner/banner";
 
 interface Props {
@@ -18,11 +18,11 @@ export default function OurServices() {
         <div className="mx-auto mb-16 max-w-3xl text-center">
 
           <span className="rounded-full bg-blue-100 px-4 py-2 text-sm font-semibold text-blue-600">
-            {serviceData.badge}
+            {homeServiceData.badge}
           </span>
 
           <h2 className="mt-5 flex items-center gap-2 text-center justify-center text-4xl font-bold text-slate-900">
-            {serviceData.heading} <span className="block text-blue-600"> {serviceData.highlight} </span>
+            {homeServiceData.heading} <span className="block text-blue-600"> {homeServiceData.highlight} </span>
           </h2>
 
         </div>
@@ -30,7 +30,7 @@ export default function OurServices() {
         {/* Cards */}
         <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
 
-          {serviceData.services.map((service) => (
+          {homeServiceData.services.map((service) => (
             <div
               key={service.id}
               className="group rounded-3xl border border-slate-200 bg-white p-8 transition-all duration-300 hover:-translate-y-2 hover:border-blue-600 hover:shadow-2xl"

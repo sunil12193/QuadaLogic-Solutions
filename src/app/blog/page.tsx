@@ -9,6 +9,7 @@ import BlogPagination from "@/components/Blogs/BlogPagination";
 import { Blog, BlogCategory, BlogTag } from "@/types/blog/blog.type";
 import { blogPageData } from "@/data/blog/blog.dummy";
 import Hero from "@/components/Banner/Hero";
+import { heroBlog } from "@/data/banner/commonBanner.dummy";
 
 export default function BlogPage() {
   const [search, setSearch] = useState("");
@@ -75,7 +76,7 @@ export default function BlogPage() {
       {/* Hero */}
 
       <Hero
-        data={blogPageData.hero}
+        data={heroBlog}
       />
 
       {/* Featured Blog */}

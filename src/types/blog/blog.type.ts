@@ -4,12 +4,6 @@ export interface BlogAuthor {
     designation: string;
     avatar: string;
 }
-export interface BlogHero {
-    badge: string;
-    heading: string;
-    description: string;
-    image: string;
-}
 
 export interface BlogContent {
   introduction: string;
@@ -77,8 +71,6 @@ export interface BlogPageData {
     heading: string;
     highlight: string;
     description: string;
-
-    hero: BlogHero;
 
     featuredPost: Blog;
 

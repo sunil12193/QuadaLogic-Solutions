@@ -1,6 +1,7 @@
 import { HomeServiceSection } from "@/types/service/homeService";
+import { ServicesPageData } from "@/types/service/service.type";
 
-export const serviceData: HomeServiceSection = {
+export const homeServiceData: HomeServiceSection = {
   badge: "Our Services",
 
   heading: "We Build",
@@ -55,6 +56,68 @@ export const serviceData: HomeServiceSection = {
         "SEO, social media marketing and performance campaigns to grow your business.",
       image: "/services/digital-marketing.png",
       href: "/services/digital-marketing",
+    },
+  ],
+};
+
+export const servicesData: ServicesPageData = {
+  badge: "Our Services",
+
+  heading: "Solutions That",
+
+  highlight: "Drive Business Growth",
+
+  description:
+    "From startups to enterprises, we deliver scalable digital solutions designed to accelerate innovation and business success.",
+
+  services: [
+    {
+      id: 1,
+      title: "Website Development",
+      slug: "website-development",
+      description:
+        "Modern responsive websites built using Next.js, React and the latest technologies.",
+      image: "/services/web-development.jpeg",
+    },
+    {
+      id: 2,
+      title: "Mobile App Development",
+      slug: "mobile-development",
+      description:
+        "Cross-platform Android & iOS applications with excellent performance.",
+      image: "/services/mobile-development.jpeg",
+    },
+    {
+      id: 3,
+      title: "Custom Software",
+      slug: "software-development",
+      description:
+        "Business software tailored to automate operations and improve productivity.",
+      image: "/services/software-development.jpeg",
+    },
+    {
+      id: 4,
+      title: "UI / UX Design",
+      slug: "ui-ux-design",
+      description:
+        "Beautiful and user-focused interfaces that improve customer engagement.",
+      image: "/services/ui-ux-design.jpeg",
+    },
+    {
+      id: 5,
+      title: "Cloud Solutions",
+      slug: "cloud-solutions",
+      description:
+        "Secure cloud infrastructure, deployment and DevOps automation.",
+      image: "/services/cloude.jpeg",
+    },
+    {
+      id: 6,
+      title: "AI Solutions",
+      slug: "ai-solutions",
+      description:
+        "AI-powered applications, chatbots and automation solutions for businesses.",
+      image: "/services/ai.jpeg",
     },
   ],
 };
