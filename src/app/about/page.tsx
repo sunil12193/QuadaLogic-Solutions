@@ -5,13 +5,13 @@ import WhoWeAre from "@/components/common/WhoWeAre";
 import WhyChooseUs from "@/components/common/WhyChoose";
 import Clients from "@/components/Home/Clients";
 import { WhoWeAreDataAbout } from "@/data/about/about.dummy";
-import { heroData, pageBannerData } from "@/data/banner/commonBanner.dummy";
+import { heroAbout } from "@/data/banner/commonBanner.dummy";
 import { technologyData } from "@/data/technologies.dummy";
 
 export default function AboutPage() {
   return (
     <>
-      <Hero data={heroData} />
+      <Hero data={heroAbout} />
       <WhoWeAre data={WhoWeAreDataAbout} />
       <WhyChooseUs />
       <Clients data={technologyData} />
